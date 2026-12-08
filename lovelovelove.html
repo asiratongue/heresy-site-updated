@@ -1,0 +1,138 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Page</title>
+<meta name="generator" content="WYSIWYG Web Builder 17 - https://www.wysiwygwebbuilder.com">
+<link href="heresy_world_27.css" rel="stylesheet">
+<link href="lovelovelove.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="wb_Text2" style="position:absolute;left:10px;top:0px;width:600px;height:101px;z-index:1;">
+<span style="color:#FFFFFF;font-family:'Palatino Linotype';font-size:75px;">&quot;LANDING&quot;</span></div>
+<div id="Html1" style="position:absolute;left:31px;top:296px;width:538px;height:383px;z-index:2">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal</title>
+    </head>
+<body>
+
+<div class="artist-portal-container">
+    <form id="release-signup-form" action="https://assets.mailerlite.com/jsonp/2415409/forms/189661910826746998/subscribe" method="POST" target="ghost-frame">
+        
+        <input type="hidden" name="ml-submit" value="1" />
+        <input type="hidden" name="ajax" value="1" />
+        
+        <div class="portal-input-wrapper">
+            <input 
+                type="email" 
+                name="fields[email]" 
+                id="fan-email" 
+                placeholder="sign up (optional)" 
+                autocomplete="off"
+            />
+        </div>
+
+        <div class="portal-link-wrapper">
+            <button type="submit" id="spotify-direct-btn">
+                <img src="https://raw.githubusercontent.com/asiratongue/heresy-site/refs/heads/main/images/truth-gif-template.gif" alt="Truth">
+            </button>
+        </div>
+
+    </form>
+</div>
+
+<iframe name="ghost-frame" id="ghost-frame" style="display:none;"></iframe>
+
+<script>
+document.getElementById('release-signup-form').addEventListener('submit', function(e) {
+    var emailInput = document.getElementById('fan-email');
+    var emailVal = emailInput.value.trim();
+    var btn = document.getElementById('spotify-direct-btn');
+
+    if (emailVal === "") {
+        e.preventDefault(); 
+        window.location.href = "spotify:artist:6MNAaYgMqEhU5rXvo32oRN";
+        setTimeout(function() {
+            window.location.href = "https://open.spotify.com/artist/6MNAaYgMqEhU5rXvo32oRN";
+        }, 1000);
+        return;
+    }
+    
+    btn.classList.add('processing');
+
+    setTimeout(function() {
+        window.location.href = "spotify:artist:6MNAaYgMqEhU5rXvo32oRN";
+        
+        setTimeout(function() {
+            window.location.href = "https://open.spotify.com/artist/6MNAaYgMqEhU5rXvo32oRN";
+            btn.classList.remove('processing');
+        }, 1000);
+    }, 800);
+});
+</script>
+
+</body>
+</html></div>
+<div id="Html3" style="position:absolute;left:125px;top:679px;width:270px;height:200px;z-index:3">
+<div id="countdown-container" style="display: inline-block; transform: scaleX(-1); animation: breathe 4s ease-in-out infinite;">
+    <div id="countdown" style="font-family: times new roman; font-size: 60px; color: white;"></div>
+</div>
+
+
+<script>
+    // Target date: Jan 29, 2103
+    const targetDate = new Date("Jan 29, 2103 00:00:00").getTime();
+
+    const timer = setInterval(function() {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        
+        document.getElementById("countdown").innerHTML = days;
+
+        if (distance < 0) {
+            clearInterval(timer);
+            document.getElementById("countdown").innerHTML = "EXPIRED";
+        }
+    }, 1000);
+</script></div>
+<div id="Html2" style="position:absolute;left:145px;top:695px;width:270px;height:230px;z-index:4">
+<div id="uk-countdown" style="font-family: times new roman; font-size: 30px; color: #FF0000;">
+    Loading...
+</div>
+
+<script>
+    function updateUKCountdown() {
+        const now = new Date();
+        
+        // Calculate milliseconds passed since local midnight
+        const midnight = new Date();
+        midnight.setHours(24, 0, 0, 0); // Sets time to 00:00:00 of the NEXT day
+        
+        const diff = midnight - now; // Difference in milliseconds
+        
+        // Convert to HH:MM:SS
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+        
+        const display = [hours, minutes, seconds]
+            .map(val => String(val).padStart(2, '0'))
+            .join(':');
+            
+        document.getElementById("uk-countdown").innerHTML = display;
+    }
+
+    updateUKCountdown();
+    setInterval(updateUKCountdown, 1000);
+</script></div>
+<div id="wb_Text1" style="position:absolute;left:106px;top:569px;width:364px;height:15px;z-index:5;">
+<span style="color:#FF0000;font-family:Arial;font-size:13px;">choose </span><span style="color:#FFFFFF;font-family:Arial;font-size:13px;">the option that flashes truth.</span></div>
+</body>
+</html>
