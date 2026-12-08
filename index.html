@@ -1,0 +1,187 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>heresy</title>
+<meta name="generator" content="WYSIWYG Web Builder 17 Trial Version - https://www.wysiwygwebbuilder.com">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="heresy_world_27.css" rel="stylesheet">
+<link href="index.css" rel="stylesheet">
+</head>
+<body>
+<div id="wb_Image15">
+<img src="images/graphix.png" id="Image15" alt="" width="686" height="686"></div>
+<div id="wb_LayoutGrid1">
+<div id="LayoutGrid1">
+<div class="row">
+<div class="col-1">
+<div id="Html2">
+<div id="uk-countdown">
+    Loading...
+</div>
+
+<script>
+    function updateUKCountdown() {
+        const now = new Date();
+        
+        // Calculate milliseconds passed since local midnight
+        const midnight = new Date();
+        midnight.setHours(24, 0, 0, 0); // Sets time to 00:00:00 of the NEXT day
+        
+        const diff = midnight - now; // Difference in milliseconds
+        
+        // Convert to HH:MM:SS
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+        
+        const display = [hours, minutes, seconds]
+            .map(val => String(val).padStart(2, '0'))
+            .join(':');
+            
+        document.getElementById("uk-countdown").innerHTML = display;
+    }
+
+    updateUKCountdown();
+    setInterval(updateUKCountdown, 1000);
+</script></div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_Marquee1">
+<div id="Marquee1">
+<span style="color:#000000;">anarchy everywhere / all eyes open / kill your boss / love everyone / war anytime / fuck the clock / God is </span></div></div>
+
+<div id="wb_music">
+<span style="color:#000000;"><a href="https://open.spotify.com/track/17TPu0JAO4mazWZz3px7z1?si=29754472f05842fa" class="style1_copy">music</a><br></span></div>
+<div id="wb_store">
+<span style="color:#000000;"><a href="./store.html" class="style1_copy">store</a></span></div>
+<div id="wb_contact">
+<span style="color:#000000;"><a href="./hello.html" class="style1_copy">contact</a></span></div>
+<div id="wb_words">
+<span style="color:#000000;"><a href="./words.html" class="style1_copy">words</a></span></div>
+<div id="wb_LayoutGrid2">
+<div id="LayoutGrid2">
+<div class="row">
+<div class="col-1">
+<div id="wb_Text5">
+<span style="color:#000000;font-family:Arial;font-size:27px;"><a href="tel:+4475480000582" class="style1">heresy is A </a></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="wb_Text6">
+<span style="color:#000000;">Works:</span></div>
+<div id="wb_Image1">
+<img src="images/placeholder art.png" id="Image1" alt="" width="262" height="262"></div>
+<div id="wb_Text7">
+<span style="color:#000000;">27</span></div>
+<div id="wb_Text8">
+<span style="color:#000000;">releases SUMMER 2027</span></div>
+<div id="wb_Image2">
+<img src="images/3000x3000-2215742--A2B15776-3F1A-4E1F-A7440135524BF72A--1594462089123--FOREVER..jpg" id="Image2" alt="" width="264" height="264"></div>
+<div id="wb_Text9">
+<span style="color:#000000;">For3ver</span></div>
+<div id="wb_Text10">
+<span style="color:#000000;">released JULY 2020</span></div>
+<div id="wb_Marquee2">
+<div id="Marquee2">
+<span style="color:#000000;font-family:Arial;font-size:15px;">?&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; ?&nbsp;&nbsp; &nbsp;&nbsp; ?</span></div></div>
+<div id="wb_Marquee3">
+<div id="Marquee3">
+<span style="color:#000000;">?&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; ⒶⒶⒶⒶ?&nbsp;&nbsp; &nbsp;&nbsp; ?</span></div></div>
+<div id="wb_Image3">
+<img src="images/lush.png" id="Image3" alt="" width="236" height="236"></div>
+<div id="wb_Image4">
+<img src="images/OFFDA5HITSTAPE.png" id="Image4" alt="" width="260" height="260"></div>
+<div id="wb_Marquee4">
+<div id="Marquee4">
+<span style="color:#000000;">!!</span><span style="color:#000000;">⩜⃝</span><span style="color:#000000;"> </span><span style="color:#000000;">⩜⃝</span><span style="color:#000000;">&nbsp;&nbsp; &nbsp;&nbsp; </span><span style="color:#000000;">⩜⃝</span><span style="color:#000000;">!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!</span></div></div>
+<div id="wb_Image5">
+<img src="images/lucy-sky,-anarchyjj.jpg" id="Image5" alt="" width="120" height="120"></div>
+<div id="wb_Image6">
+<img src="images/IMG_9982.png" id="Image6" alt="" width="205" height="205"></div>
+<div id="wb_Image7">
+<img src="images/IMG_9981.png" id="Image7" alt="" width="113" height="113"></div>
+<div id="wb_Image8">
+<img src="images/eudemonia-loner.jpg" id="Image8" alt="" width="135" height="135"></div>
+<div id="wb_Image9">
+<img src="images/dethvol2 p 1 copysds.png" id="Image9" alt="" width="111" height="111"></div>
+<div id="Html3">
+<div id="countdown-container">
+    <div id="countdown"></div>
+</div>
+
+
+<script>
+    // Target date: Jan 29, 2103
+    const targetDate = new Date("Jan 29, 2103 00:00:00").getTime();
+
+    const timer = setInterval(function() {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        
+        document.getElementById("countdown").innerHTML = days;
+
+        if (distance < 0) {
+            clearInterval(timer);
+            document.getElementById("countdown").innerHTML = "EXPIRED";
+        }
+    }, 1000);
+</script></div>
+<div id="wb_Image10">
+<img src="images/AW 2020.png" id="Image10" alt="" width="283" height="283"></div>
+<div id="wb_Image11">
+<img src="images/ps777twoo.jpg" id="Image11" alt="" width="295" height="295"></div>
+<div id="wb_Image12">
+<img src="images/grey-whirled--hi-q.jpg" id="Image12" alt="" width="212" height="212"></div>
+<div id="wb_Image13">
+<img src="images/happy halloween.png" id="Image13" alt="" width="263" height="265"></div>
+<div id="wb_Text11">
+<span style="color:#000000;">RIP </span><span style="color:#FF00FF;">(soon)</span></div>
+<div id="wb_Text12">
+<span style="color:#DCDCDC;">2020 - 2024</span></div>
+<div id="wb_Image14">
+<img src="images/toppng.com-python-logo-514x512.png" id="Image14" alt="" width="82" height="82"></div>
+<div id="wb_Text13">
+<span style="color:#000000;">1 FIRE<br>2 WAKE UP!<br>3 CORONA ZOMBYS 2021<br>4 13 + 20<br>5 80s DUTCH HARDCORE PORN MUSIC INTERLUDE (Lol)<br>6 CIVILIANS VS THE ONES THAT CONTROL THE CIAVILLANS<br>7 BIRTH PANGS (RIP P)<br>8 NEO ECONOMY<br>9 3 RINGSSS<br>10 AM I 24 Or 24039 OR 30429818<br><br></span></div>
+<div id="wb_Text14">
+<span style="color:#000000;font-family:Arial;font-size:13px;">a slyskys ltd</span></div>
+<div id="Html1">
+        <div class="portal-input-wrapper">
+            <input 
+                type="email" 
+                name="fields[email]" 
+                id="fan-email" 
+                placeholder="ENTER EMAIL" 
+                autocomplete="off"
+            />
+        </div></div>
+<div id="wb_MediaPlayer1">
+<audio id="MediaPlayer1" controls>
+<source src="JOKAH_170 (mix 1) = no limiter.wav" type="audio/wav">
+</audio>
+</div>
+<div id="wb_MediaPlayer2">
+<audio id="MediaPlayer2" controls>
+<source src="snake escape.wav (mix2).wav" type="audio/wav">
+</audio>
+</div>
+<div id="wb_MediaPlayer3">
+<audio id="MediaPlayer3" controls>
+<source src="l00k@thestars.wav" type="audio/wav">
+</audio>
+</div>
+<div id="wb_Text1">
+<span style="color:#000000;"><a href="https://www.youtube.com/playlist?list=PLSPRN6Iop2kI">bootlegs</a></span></div>
+<div id="wb_Text2">
+<span style="color:#FF00FF;font-family:Arial;font-size:8px;">w/ Adebayo S.</span></div>
+<div id="wb_Marquee5">
+<div id="Marquee5">
+<span style="color:#00FF7F;">1001110001011101111</span></div></div>
+</body>
+</html>
