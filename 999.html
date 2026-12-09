@@ -1,0 +1,158 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>246234223467</title>
+<meta name="generator" content="WYSIWYG Web Builder 17 - https://www.wysiwygwebbuilder.com">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="heresy_world_27.css" rel="stylesheet">
+<link href="999.css" rel="stylesheet">
+</head>
+<body>
+<div id="reverseclock">
+<div id="uk-countdown">
+    Loading...
+</div>
+
+<script>
+    function updateUKCountdown() {
+        const now = new Date();
+        
+        // Calculate milliseconds passed since local midnight
+        const midnight = new Date();
+        midnight.setHours(24, 0, 0, 0); // Sets time to 00:00:00 of the NEXT day
+        
+        const diff = midnight - now; // Difference in milliseconds
+        
+        // Convert to HH:MM:SS
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+        
+        const display = [hours, minutes, seconds]
+            .map(val => String(val).padStart(2, '0'))
+            .join(':');
+            
+        document.getElementById("uk-countdown").innerHTML = display;
+    }
+
+    updateUKCountdown();
+    setInterval(updateUKCountdown, 1000);
+</script></div>
+<div id="deathclock">
+<div id="countdown-container">
+    <div id="countdown"></div>
+</div>
+
+
+<script>
+    // Target date: Jan 29, 2103
+    const targetDate = new Date("Jan 29, 2103 00:00:00").getTime();
+
+    const timer = setInterval(function() {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        
+        document.getElementById("countdown").innerHTML = days;
+
+        if (distance < 0) {
+            clearInterval(timer);
+            document.getElementById("countdown").innerHTML = "EXPIRED";
+        }
+    }, 1000);
+</script></div>
+<div id="portal">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal</title>
+    </head>
+<body>
+
+<div class="artist-portal-container">
+    <form id="release-signup-form" action="https://assets.mailerlite.com/jsonp/2415409/forms/189661910826746998/subscribe" method="POST" target="ghost-frame">
+        
+        <input type="hidden" name="ml-submit" value="1" />
+        <input type="hidden" name="ajax" value="1" />
+        
+        <div class="portal-input-wrapper">
+            <input 
+                type="email" 
+                name="fields[email]" 
+                id="fan-email" 
+                placeholder="" 
+                autocomplete="off"
+            />
+        </div>
+
+        <div class="portal-link-wrapper">
+            <button type="submit" id="spotify-direct-btn">
+                <img src="https://raw.githubusercontent.com/asiratongue/heresy-site-updated/main/images/truthgif2342.webp" alt="Truth">
+            </button>
+        </div>
+
+    </form>
+</div>
+
+<iframe name="ghost-frame" id="ghost-frame"></iframe>
+
+<script>
+document.getElementById('release-signup-form').addEventListener('submit', function(e) {
+    var emailInput = document.getElementById('fan-email');
+    var emailVal = emailInput.value.trim();
+    var btn = document.getElementById('spotify-direct-btn');
+
+    if (emailVal === "") {
+        e.preventDefault(); 
+        window.location.href = "spotify:artist:6MNAaYgMqEhU5rXvo32oRN";
+        setTimeout(function() {
+            window.location.href = "https://open.spotify.com/artist/6MNAaYgMqEhU5rXvo32oRN";
+        }, 1000);
+        return;
+    }
+    
+    btn.classList.add('processing');
+
+    setTimeout(function() {
+        window.location.href = "spotify:artist:6MNAaYgMqEhU5rXvo32oRN";
+        
+        setTimeout(function() {
+            window.location.href = "https://open.spotify.com/artist/6MNAaYgMqEhU5rXvo32oRN";
+            btn.classList.remove('processing');
+        }, 1000);
+    }, 800);
+});
+</script>
+
+</body>
+</html></div>
+<div id="wb_Text2">
+<span style="color:#191970;font-family:Arial;font-size:13px;">choose </span><span style="color:#FFFFFF;font-family:Arial;font-size:13px;">that which flashes truth.</span></div>
+<div id="Html4">
+<!-- IP Display -->
+<p style="font-size: 18px; padding; 0 0 40 0;">Public IP: <span id="ip-display">Loading...</span></p>
+
+<script>
+  // Get and display public IP (requires calling third-party API)
+  fetch('https://api.ipify.org?format=json')
+    .then(response => response.json())
+    .then(data => {
+      document.getElementById('ip-display').textContent = data.ip;
+    })
+    .catch(() => {
+      document.getElementById('ip-display').textContent = 'Unable to retrieve';
+    });
+</script>
+
+<!-- User Agent Display (pure frontend, no API needed) -->
+<p style="position: absolute; top: 0; left: 0; font-size: 10px; margin: 55; padding: 22px 0 40 0; transform: scaleX(0.75); transform-origin: left center;">User Agent: <span id="ua-display"></span></p>
+<script>
+  document.getElementById('ua-display').textContent = navigator.userAgent;
+</script></div>
+
+</body>
+</html>
