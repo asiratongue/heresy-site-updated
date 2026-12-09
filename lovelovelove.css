@@ -111,7 +111,7 @@ input:focus, textarea:focus, select:focus
    font-family: "arial";
    font-size: 36px;
    color: #FFFFFF;
-   padding: 35px 0px 20px 0;
+   padding: 85px 0px 20px 0;
 }
 @media only screen and (max-width: 969px)
 {
