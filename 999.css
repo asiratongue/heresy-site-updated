@@ -1,6 +1,6 @@
 body
 {
-   background-color: #000000;
+   background-color: #BF247F;
    color: #000000;
    font-family: Arial;
    font-weight: normal;
@@ -45,26 +45,151 @@ input:focus, textarea:focus, select:focus
 {
    text-align: left;
 }
-#wb_Text1 
+#deathclock
+{
+   position: absolute;
+   left: 105px;
+   top: 698px;
+   width: 270px;
+   height: 200px;
+   z-index: 1;
+}
+#portal
+{
+   position: absolute;
+   left: 63px;
+   top: 168px;
+   width: 354px;
+   height: 199px;
+   z-index: 2;
+}
+#Html4
+{
+   position: absolute;
+   left: 211px;
+   top: 18px;
+   width: 269px;
+   height: 34px;
+   z-index: 4;
+}
+#countdown
+{
+   font-family: "arial";
+   font-size: 60px;
+   color: white;
+}
+#wb_Text2
+{
+   position: absolute;
+   left: 116px;
+   top: 675px;
+   width: 364px;
+   height: 15px;
+   z-index: 3;
+}
+#reverseclock
+{
+   position: absolute;
+   left: 105px;
+   top: 428px;
+   width: 270px;
+   height: 230px;
+   z-index: 0;
+}
+#ghost-frame
+{
+   display: none;
+}
+#countdown-container
+{
+   display: inline-block;
+   transform: scaleX(-1);
+   animation: breathe 4s ease-in-out infinite;
+}
+#uk-countdown
+{
+   font-family: "arial";
+   font-size: 36px;
+   color: #FFFFFF;
+   padding: 15px 0px 20px 0;
+}
+@media only screen and (max-width: 969px)
+{
+body
 {
    background-color: transparent;
    background-image: none;
-   border: 0px solid #000000;
-   border-radius: 0px;
-   padding: 0;
-   margin: 0;
-   text-align: left;
 }
-#wb_Text1 div
+#reverseclock
 {
-   text-align: left;
+   left: 33px;
+   top: 0px;
+   width: 211px;
+   height: 110px;
+   visibility: visible;
+   display: inline;
 }
+#deathclock
+{
+   left: 132px;
+   top: 712px;
+   width: 270px;
+   height: 200px;
+   visibility: visible;
+   display: inline;
+}
+#portal
+{
+   left: 48px;
+   top: 182px;
+   width: 354px;
+   height: 199px;
+   visibility: visible;
+   display: inline;
+}
+#wb_Text2
+{
+   left: 127px;
+   top: 712px;
+   width: 364px;
+   height: 15px;
+   visibility: visible;
+   display: inline;
+}
+#wb_Text2
+{
+   margin: 0;
+   padding: 0;
+}
+#Html4
+{
+   left: 211px;
+   top: 0px;
+   width: 269px;
+   height: 34px;
+   visibility: visible;
+   display: inline;
+}
+#BuildWith1
+{
+   left: 441px;
+   top: 967px;
+   width: 88px;
+   height: 31px;
+   visibility: visible;
+   display: inline;
+}
+}
+    @keyframes breathe {
+        0%, 100% { transform: scaleX(-1) scale(1); }
+        50% { transform: scaleX(-1) scale(1.1); }
+    }
         body, html {
             margin: 0;
             padding: 0;
             width: 100%;
             height: 100%;
-            background-color: #000000;
+            background-color: #BF247F;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -79,7 +204,7 @@ input:focus, textarea:focus, select:focus
             align-items: center;
             width: 100%;
             max-width: 340px;
-            padding: 5px;
+            padding: 50px;
             box-sizing: border-box;
         }
 
@@ -103,12 +228,12 @@ input:focus, textarea:focus, select:focus
             background: white;
             border: none;
             border-bottom: 1px solid #000000;
-            color: #FF0000;
+            color: #FFFFF;
             box-sizing: border-box;
             text-align: center;
             outline: none;
             transition: border-color 0.3s ease, opacity 0.3s ease;
-            opacity: 0.5;
+            opacity: 0;
             text-transform: uppercase;
         }
 
@@ -118,8 +243,8 @@ input:focus, textarea:focus, select:focus
         }
 
         #fan-email::placeholder {
-            color: #FF0000;
-            opacity: 0.35;
+            color: #FFFFF;
+            opacity: 0;
         }
 
         .portal-link-wrapper {
@@ -127,6 +252,7 @@ input:focus, textarea:focus, select:focus
         }
 
         #spotify-direct-btn {
+            scale: 200%;
             background: none;
             border: none;
             padding: 0;
@@ -157,7 +283,4 @@ input:focus, textarea:focus, select:focus
             opacity: 0.5;
             pointer-events: none;
         }
-        @keyframes breathe {
-        0%, 100% { transform: scaleX(-1) scale(1); }
-        50% { transform: scaleX(-1) scale(1.1); }
-    }
+    
